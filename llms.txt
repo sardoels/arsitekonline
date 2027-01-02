@@ -26,3 +26,9 @@
 ## Kategori Khusus: Smart Cabin / Capsule (ala Bobocabin)
 - Kisaran: Cluster–Luxury (Rp 4,5–10 jt+/m²), dihitung per unit modular (±18–25 m²).
 - Dikecualikan dari syarat lahan ≥ 250 m² rumah Luxury; site work lahan miring, decking luar, dan utilitas kawasan wisata dihitung terpisah.
+
+## Koefisien Jumlah Lantai (Otomatis pada Kalkulator)
+- 1 Lantai: ×1,00
+- 2 Lantai: ×1,08 (+8% struktur/dak/tangga)
+- 3 Lantai: ×1,15 (+15%)
+- 4+ Lantai / Rooftop: ×1,25 (+25%)

@@ -123,34 +123,34 @@
   <!-- Fixed Navigation Header (mobile-safe, avoids GPU tile dropout) -->
   <header class="fixed top-0 inset-x-0 z-50 bg-ink-950/95 backdrop-blur-sm border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="#beranda" class="flex items-center gap-2.5 shrink-0">
-        <span class="w-9 h-9 rounded-lg bg-brass-500/15 border border-brass-500/40 flex items-center justify-center">
-          <svg class="w-5 h-5 text-brass-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <a href="#beranda" class="flex items-center gap-2 min-w-0">
+        <span class="w-8 h-8 sm:w-9 sm:h-9 shrink-0 rounded-lg bg-brass-500/15 border border-brass-500/40 flex items-center justify-center">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brass-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 10.5L12 3l9 7.5"></path>
             <path d="M5 9.5V20h14V9.5"></path>
             <path d="M9 20v-6h6v6"></path>
           </svg>
         </span>
-        <div class="leading-tight">
-          <span class="block text-sm font-semibold tracking-wide text-white">jasaarsitekjabar<span class="text-brass-400">.biz.id</span></span>
-          <span class="block text-[10px] uppercase tracking-[0.16em] text-zinc-400">Studio Arsitektur &amp; Estimator</span>
+        <div class="leading-tight min-w-0">
+          <span class="block text-xs sm:text-sm font-semibold tracking-wide text-white truncate">jasaarsitekjabar<span class="text-brass-400">.biz.id</span></span>
+          <span class="hidden sm:block text-[10px] uppercase tracking-[0.16em] text-zinc-400">Studio Arsitektur &amp; Estimator</span>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-300">
-        <a href="#spesifikasi" class="hover:text-brass-300 transition-colors">Spesifikasi</a>
-        <a href="#estimator" class="hover:text-brass-300 transition-colors">Estimator Harga</a>
-        <a href="#perbandingan" class="hover:text-brass-300 transition-colors">Perbandingan</a>
-        <a href="#luxury-standar" class="hover:text-brass-300 transition-colors">Standar Luxury</a>
-        <a href="#sampel-bangunan" class="hover:text-brass-300 transition-colors">Sampel Bangunan</a>
+      <nav class="hidden md:flex items-center gap-5 text-sm text-zinc-300 shrink-0">
+        <a href="#estimator" class="hover:text-brass-300 transition-colors">Estimator</a>
+        <a href="#spesifikasi" data-open-tab="kelas" class="tab-jump hover:text-brass-300 transition-colors">Kelas Harga</a>
+        <a href="#spesifikasi" data-open-tab="luxury" class="tab-jump hover:text-brass-300 transition-colors">Standar Luxury</a>
+        <a href="#spesifikasi" data-open-tab="perbandingan" class="tab-jump hover:text-brass-300 transition-colors">Perbandingan</a>
+        <a href="#spesifikasi" data-open-tab="sampel" class="tab-jump hover:text-brass-300 transition-colors">Sampel Tipe</a>
         <a href="#faq" class="hover:text-brass-300 transition-colors">FAQ</a>
       </nav>
 
-      <div class="flex items-center gap-2 shrink-0">
-        <a href="#estimator" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-brass-500 hover:bg-brass-400 text-ink-950 font-semibold text-xs sm:text-sm transition-colors">
-          Hitung Estimasi
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <a href="#estimator" class="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-2 rounded-lg bg-brass-500 hover:bg-brass-400 text-ink-950 font-semibold text-xs sm:text-sm transition-colors whitespace-nowrap">
+          <span class="hidden sm:inline">Hitung&nbsp;</span>Estimasi
         </a>
-        <button id="mobileMenuBtn" type="button" aria-label="Buka menu" class="md:hidden p-2 rounded-lg text-zinc-300 hover:text-white hover:bg-white/10 transition-colors">
+        <button id="mobileMenuBtn" type="button" aria-label="Buka menu" class="md:hidden p-1.5 rounded-lg text-zinc-300 hover:text-white hover:bg-white/10 transition-colors">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
           </svg>
@@ -160,12 +160,12 @@
 
     <!-- Mobile Dropdown Nav -->
     <div id="mobileMenu" class="hidden md:hidden bg-ink-900 border-t border-white/10 px-4 py-3 space-y-1 text-sm">
-      <a href="#spesifikasi" class="mobile-nav-link block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Spesifikasi Kelas</a>
       <a href="#estimator" class="mobile-nav-link block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Estimator Harga</a>
-      <a href="#perbandingan" class="mobile-nav-link block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Perbandingan Material</a>
-      <a href="#luxury-standar" class="mobile-nav-link block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Ketentuan Lahan Luxury</a>
-      <a href="#sampel-bangunan" class="mobile-nav-link block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Sampel Bangunan</a>
-      <a href="#faq" class="mobile-nav-link block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">FAQ</a>
+      <a href="#spesifikasi" data-open-tab="kelas" class="mobile-nav-link tab-jump block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">3 Kelas Harga</a>
+      <a href="#spesifikasi" data-open-tab="luxury" class="mobile-nav-link tab-jump block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Detail &amp; Syarat Luxury</a>
+      <a href="#spesifikasi" data-open-tab="perbandingan" class="mobile-nav-link tab-jump block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Tabel Perbandingan</a>
+      <a href="#spesifikasi" data-open-tab="sampel" class="mobile-nav-link tab-jump block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Sampel Tipe Bangunan</a>
+      <a href="#faq" class="mobile-nav-link block px-3 py-2 rounded-lg text-zinc-200 hover:bg-white/5">Alur Kerja &amp; FAQ</a>
     </div>
   </header>
 
@@ -178,7 +178,7 @@
         <div class="absolute inset-0 bg-gradient-to-r from-ink-950 via-ink-950/85 to-ink-950/45"></div>
       </div>
 
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 lg:py-24">
         <div class="max-w-2xl">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brass-500/15 border border-brass-500/35 text-brass-300 text-xs font-medium tracking-wide mb-6">
             <span class="w-1.5 h-1.5 rounded-full bg-brass-400"></span>
@@ -223,104 +223,8 @@
       </div>
     </section>
 
-    <!-- THREE TIER SHOWCASE -->
-    <section id="spesifikasi" class="overflow-hidden py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
-        <div class="max-w-2xl">
-          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-600 mb-2">Katalog Spesifikasi</p>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink-950">Tiga Kelas Kualitas Bangunan</h2>
-          <p class="mt-3 text-sm sm:text-base text-zinc-600">Pilih kelas yang paling sesuai dengan kebutuhan lahan, gaya hidup, dan target anggaran Anda. Klik tombol simulasi pada masing-masing kelas untuk mengisi estimator otomatis.</p>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
-        <!-- Standar -->
-        <article class="bg-white rounded-2xl overflow-hidden border border-zinc-200/80 shadow-sm flex flex-col">
-          <div class="relative aspect-[4/3] overflow-hidden bg-zinc-100">
-            <img src="images/standar.jpg" alt="Contoh rumah tipe Standar 1 lantai minimalis" class="w-full h-full object-cover">
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ink-950/80 backdrop-blur-sm text-white text-xs font-medium">1 Lantai · Fungsional</span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col">
-            <div class="flex items-baseline justify-between gap-2 mb-3">
-              <h3 class="font-display text-2xl font-bold text-ink-950">Standar</h3>
-              <span class="text-sm font-bold text-brass-600">Rp 3–4 jt/m²</span>
-            </div>
-            <p class="text-sm text-zinc-600 mb-5">Pilihan ekonomis dan rapi untuk hunian pertama keluarga kecil dengan material terpercaya.</p>
-
-            <ul class="space-y-2.5 text-sm text-zinc-700 flex-1">
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Dinding:</strong> Bata ringan (Hebel)</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Struktur:</strong> Rumah 1 lantai beton bertulang</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Finishing:</strong> Plester aci &amp; cat standar Avitex/setara</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Atap:</strong> Rangka baja ringan &amp; genteng keramik</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Lantai:</strong> Keramik Roman/setara</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Sanitasi:</strong> American Standard/setara</span></li>
-            </ul>
-
-            <button type="button" data-select-tier="standar" class="mt-6 w-full py-2.5 rounded-xl border border-ink-900 text-ink-900 hover:bg-ink-900 hover:text-white font-semibold text-sm transition-colors">
-              Simulasi Kelas Standar
-            </button>
-          </div>
-        </article>
-
-        <!-- Cluster Medium -->
-        <article class="bg-white rounded-2xl overflow-hidden border-2 border-brass-500/60 shadow-md flex flex-col relative">
-          <div class="relative aspect-[4/3] overflow-hidden bg-zinc-100">
-            <img src="images/cluster.jpg" alt="Contoh rumah tipe Cluster Medium 2 lantai" class="w-full h-full object-cover">
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brass-500 text-ink-950 text-xs font-semibold">Paling Diminati</span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col">
-            <div class="flex items-baseline justify-between gap-2 mb-3">
-              <h3 class="font-display text-2xl font-bold text-ink-950">Cluster <span class="text-base font-sans font-normal text-zinc-500">(Medium)</span></h3>
-              <span class="text-sm font-bold text-brass-600">Rp 4–6 jt/m²</span>
-            </div>
-            <p class="text-sm text-zinc-600 mb-5">Keseimbangan optimal antara kekuatan struktur 2 lantai, estetika modern, dan material tahan lama.</p>
-
-            <ul class="space-y-2.5 text-sm text-zinc-700 flex-1">
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Dinding:</strong> Bata merah konvensional</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Struktur:</strong> Rumah 2 lantai</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Finishing:</strong> Plester aci &amp; cat Jotun/Dulux/setara</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Atap:</strong> Rangka baja ringan &amp; genteng keramik</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Lantai:</strong> Granite tile/setara</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Sanitasi:</strong> TOTO/setara</span></li>
-            </ul>
-
-            <button type="button" data-select-tier="cluster" class="mt-6 w-full py-2.5 rounded-xl bg-ink-950 hover:bg-brass-500 text-white hover:text-ink-950 font-semibold text-sm transition-colors">
-              Simulasi Kelas Cluster
-            </button>
-          </div>
-        </article>
-
-        <!-- Luxury -->
-        <article class="bg-ink-950 text-white rounded-2xl overflow-hidden border border-brass-500/40 shadow-xl flex flex-col">
-          <div class="relative aspect-[4/3] overflow-hidden bg-ink-900">
-            <img src="images/luxury.jpg" alt="Contoh rumah tipe Luxury di lahan luas terpisah" class="w-full h-full object-cover">
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ink-950/85 border border-brass-400/50 text-brass-300 text-xs font-medium">Lahan Luas · Detached</span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col">
-            <div class="flex items-baseline justify-between gap-2 mb-3">
-              <h3 class="font-display text-2xl font-bold text-white">Luxury</h3>
-              <span class="text-sm font-bold text-brass-300">Mulai Rp 6 jt+/m²</span>
-            </div>
-            <p class="text-sm text-zinc-300 mb-5">Residensi eksklusif di lahan terpisah tanpa menempel tetangga, dengan material impor dan integrasi smart home.</p>
-
-            <ul class="space-y-2.5 text-sm text-zinc-200 flex-1">
-              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Struktur:</strong> Pondasi dalam (tiang pancang/bored pile), Baja WF, Wiremesh, high ceiling 3,5–4 m</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Lantai:</strong> Marmer impor (Statuario/Carrara/Travertine) / big slab &amp; parket kayu solid</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Sanitasi:</strong> TOTO Neorest, Kohler, atau Grohe</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Pintu &amp; Kaca:</strong> Jati/ulin oversized + smart lock, aluminium/UPVC + double/tempered glass</span></li>
-              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Utilitas:</strong> Smart home, listrik 5.500–11.000+ VA, solar water heater, opsi lift &amp; pool</span></li>
-            </ul>
-
-            <button type="button" data-select-tier="luxury" class="mt-6 w-full py-2.5 rounded-xl bg-brass-500 hover:bg-brass-400 text-ink-950 font-semibold text-sm transition-colors">
-              Simulasi Kelas Luxury
-            </button>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <!-- INTERACTIVE ESTIMATOR SECTION -->
-    <section id="estimator" class="overflow-hidden bg-ink-950 text-white py-16 sm:py-24">
+    <section id="estimator" class="overflow-hidden bg-ink-950 text-white py-12 sm:py-16 border-t border-white/10">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-2xl mb-10">
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-400 mb-2">Kalkulator Interaktif</p>
@@ -370,6 +274,7 @@
                 <div>
                   <label for="demoArea" class="block text-xs text-zinc-300 mb-1.5">Luas Area Dibongkar (m²)</label>
                   <input id="demoArea" type="number" min="0" max="5000" value="80" class="w-full px-3.5 py-2.5 rounded-xl bg-ink-900 border border-white/10 text-white text-sm focus:outline-none focus:border-brass-500">
+                  <p id="demoWarn" class="hidden mt-1 text-[10px] text-amber-300">Luas bongkar 0 m² (tanpa biaya bongkar).</p>
                 </div>
                 <div>
                   <label for="demoLevel" class="block text-xs text-zinc-300 mb-1.5">Tingkat Pembongkaran</label>
@@ -437,7 +342,7 @@
                   <input id="landArea" type="number" min="36" max="5000" value="140" class="w-full px-3.5 py-2.5 rounded-xl bg-ink-800 border border-white/10 text-white text-sm focus:outline-none focus:border-brass-500">
                 </div>
                 <div>
-                  <label for="buildArea" class="block text-xs text-zinc-300 mb-1.5">Total Luas Bangunan (m²)</label>
+                  <label for="buildArea" class="block text-xs text-zinc-300 mb-1.5">Total Luas Bangunan (semua lantai, m²)</label>
                   <input id="buildArea" type="number" min="21" max="5000" value="160" class="w-full px-3.5 py-2.5 rounded-xl bg-ink-800 border border-white/10 text-white text-sm focus:outline-none focus:border-brass-500">
                 </div>
                 <div>
@@ -447,10 +352,10 @@
                 <div>
                   <label for="floors" class="block text-xs text-zinc-300 mb-1.5">Jumlah Lantai</label>
                   <select id="floors" class="w-full px-3.5 py-2.5 rounded-xl bg-ink-800 border border-white/10 text-white text-sm focus:outline-none focus:border-brass-500">
-                    <option value="1">1 Lantai</option>
-                    <option value="2" selected>2 Lantai</option>
-                    <option value="3">3 Lantai</option>
-                    <option value="4">4+ Lantai / Rooftop</option>
+                    <option value="1">1 Lantai (×1,00)</option>
+                    <option value="2" selected>2 Lantai (×1,08 struktur)</option>
+                    <option value="3">3 Lantai (×1,15 struktur)</option>
+                    <option value="4">4+ Lantai / Rooftop (×1,25)</option>
                   </select>
                 </div>
               </div>
@@ -466,6 +371,22 @@
                   <button type="button" data-detached="no" class="detached-btn px-3.5 py-2.5 rounded-xl border text-left text-xs transition-all bg-ink-800 border-white/10 text-zinc-300 hover:border-white/25">
                     <span class="block font-semibold">Menempel (Deret / Attached)</span>
                     <span class="block text-[11px] text-zinc-400 mt-0.5">Satu atau dua sisi berbagi dinding batas</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- General Compliance Warning (Standar >1 lt / Lahan Ekstrem) -->
+            <div id="generalAlert" class="hidden rounded-xl border border-amber-400/40 bg-amber-500/10 p-4">
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0 3.75h.007v.008H12v-.008zm9.303 3.376c.866 1.5-.217 3.374-1.948 3.374H4.645c-1.73 0-2.813-1.874-1.948-3.374L10.052 3.378c.866-1.5 3.032-1.5 3.898 0l7.353 12.748z"></path>
+                </svg>
+                <div class="text-xs leading-relaxed text-amber-100 flex-1">
+                  <p class="font-semibold text-amber-300 mb-1">Catatan Kelayakan Teknis</p>
+                  <ul id="generalAlertList" class="list-disc pl-4 space-y-0.5 text-amber-100/90"></ul>
+                  <button type="button" id="switchClusterGenBtn" class="hidden mt-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-ink-950 font-semibold text-xs transition-colors">
+                    Naikkan ke Cluster (Medium)
                   </button>
                 </div>
               </div>
@@ -575,7 +496,7 @@
           </div>
 
           <!-- Right Summary & Chart Panel -->
-          <div class="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
+          <div id="summaryPanel" class="lg:col-span-5 lg:sticky lg:top-24 space-y-5 scroll-mt-20">
             <div class="bg-ink-900 border border-brass-500/40 rounded-2xl p-5 sm:p-6 shadow-2xl">
               <div class="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
                 <div>
@@ -636,7 +557,7 @@
                   <span id="brDemo" class="text-amber-300 font-medium tabular-nums">Rp 14.500.000</span>
                 </div>
                 <div class="flex justify-between">
-                  <span class="text-zinc-400"><span id="brPhysicalLabel">Konstruksi Fisik</span> (<span id="brArea">160</span> m²)</span>
+                  <span class="text-zinc-400"><span id="brPhysicalLabel">Konstruksi Fisik</span> (<span id="brArea">160</span> m²<span id="brFloorFactor"> · 2 lt ×1,08</span>)</span>
                   <span id="brPhysical" class="text-white font-medium tabular-nums">Rp 800.000.000</span>
                 </div>
                 <div class="flex justify-between">
@@ -681,9 +602,118 @@
       </div>
     </section>
 
-    <!-- FULL LUXURY ARCHITECTURAL STANDARDS -->
-    <section id="luxury-standar" class="overflow-hidden py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mb-12">
+    <!-- COMPACT TABBED SPECIFICATION HUB (All SEO content remains in DOM) -->
+    <section id="spesifikasi" class="overflow-hidden py-12 sm:py-16 bg-stonebg scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-600 mb-1.5">Referensi Lengkap</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-ink-950">Spesifikasi, Perbandingan &amp; Sampel Tipe</h2>
+          </div>
+          <div role="tablist" aria-label="Kategori Spesifikasi" class="flex flex-wrap gap-2">
+            <button type="button" role="tab" aria-selected="true" data-hub-tab="kelas" class="hub-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-ink-950 text-brass-300 border border-ink-950 transition-colors">3 Kelas Harga</button>
+            <button type="button" role="tab" aria-selected="false" data-hub-tab="luxury" class="hub-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-ink-900 border border-zinc-300 hover:border-brass-500 transition-colors">Detail Luxury</button>
+            <button type="button" role="tab" aria-selected="false" data-hub-tab="perbandingan" class="hub-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-ink-900 border border-zinc-300 hover:border-brass-500 transition-colors">Perbandingan</button>
+            <button type="button" role="tab" aria-selected="false" data-hub-tab="sampel" class="hub-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-ink-900 border border-zinc-300 hover:border-brass-500 transition-colors">Sampel Tipe</button>
+          </div>
+        </div>
+
+        <div data-hub-panel="kelas" class="hub-panel">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-600 mb-2">Katalog Spesifikasi</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink-950">Tiga Kelas Kualitas Bangunan</h2>
+          <p class="mt-3 text-sm sm:text-base text-zinc-600">Pilih kelas yang paling sesuai dengan kebutuhan lahan, gaya hidup, dan target anggaran Anda. Klik tombol simulasi pada masing-masing kelas untuk mengisi estimator otomatis.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Standar -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-zinc-200/80 shadow-sm flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-zinc-100">
+            <img src="images/standar.jpg" alt="Contoh rumah tipe Standar 1 lantai minimalis" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ink-950/80 backdrop-blur-sm text-white text-xs font-medium">1 Lantai · Fungsional</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-baseline justify-between gap-2 mb-3">
+              <h3 class="font-display text-2xl font-bold text-ink-950">Standar</h3>
+              <span class="text-sm font-bold text-brass-600">Rp 3–4 jt/m²</span>
+            </div>
+            <p class="text-sm text-zinc-600 mb-5">Pilihan ekonomis dan rapi untuk hunian pertama keluarga kecil dengan material terpercaya.</p>
+
+            <ul class="space-y-2.5 text-sm text-zinc-700 flex-1">
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Dinding:</strong> Bata ringan (Hebel)</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Struktur:</strong> Rumah 1 lantai beton bertulang</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Finishing:</strong> Plester aci &amp; cat standar Avitex/setara</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Atap:</strong> Rangka baja ringan &amp; genteng keramik</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Lantai:</strong> Keramik Roman/setara</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Sanitasi:</strong> American Standard/setara</span></li>
+            </ul>
+
+            <button type="button" data-select-tier="standar" class="mt-6 w-full py-2.5 rounded-xl border border-ink-900 text-ink-900 hover:bg-ink-900 hover:text-white font-semibold text-sm transition-colors">
+              Simulasi Kelas Standar
+            </button>
+          </div>
+        </article>
+
+        <!-- Cluster Medium -->
+        <article class="bg-white rounded-2xl overflow-hidden border-2 border-brass-500/60 shadow-md flex flex-col relative">
+          <div class="relative aspect-[4/3] overflow-hidden bg-zinc-100">
+            <img src="images/cluster.jpg" alt="Contoh rumah tipe Cluster Medium 2 lantai" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brass-500 text-ink-950 text-xs font-semibold">Paling Diminati</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-baseline justify-between gap-2 mb-3">
+              <h3 class="font-display text-2xl font-bold text-ink-950">Cluster <span class="text-base font-sans font-normal text-zinc-500">(Medium)</span></h3>
+              <span class="text-sm font-bold text-brass-600">Rp 4–6 jt/m²</span>
+            </div>
+            <p class="text-sm text-zinc-600 mb-5">Keseimbangan optimal antara kekuatan struktur 2 lantai, estetika modern, dan material tahan lama.</p>
+
+            <ul class="space-y-2.5 text-sm text-zinc-700 flex-1">
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Dinding:</strong> Bata merah konvensional</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Struktur:</strong> Rumah 2 lantai</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Finishing:</strong> Plester aci &amp; cat Jotun/Dulux/setara</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Atap:</strong> Rangka baja ringan &amp; genteng keramik</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Lantai:</strong> Granite tile/setara</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-600 font-bold">•</span><span><strong>Sanitasi:</strong> TOTO/setara</span></li>
+            </ul>
+
+            <button type="button" data-select-tier="cluster" class="mt-6 w-full py-2.5 rounded-xl bg-ink-950 hover:bg-brass-500 text-white hover:text-ink-950 font-semibold text-sm transition-colors">
+              Simulasi Kelas Cluster
+            </button>
+          </div>
+        </article>
+
+        <!-- Luxury -->
+        <article class="bg-ink-950 text-white rounded-2xl overflow-hidden border border-brass-500/40 shadow-xl flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-ink-900">
+            <img src="images/luxury.jpg" alt="Contoh rumah tipe Luxury di lahan luas terpisah" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ink-950/85 border border-brass-400/50 text-brass-300 text-xs font-medium">Lahan Luas · Detached</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-baseline justify-between gap-2 mb-3">
+              <h3 class="font-display text-2xl font-bold text-white">Luxury</h3>
+              <span class="text-sm font-bold text-brass-300">Mulai Rp 6 jt+/m²</span>
+            </div>
+            <p class="text-sm text-zinc-300 mb-5">Residensi eksklusif di lahan terpisah tanpa menempel tetangga, dengan material impor dan integrasi smart home.</p>
+
+            <ul class="space-y-2.5 text-sm text-zinc-200 flex-1">
+              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Struktur:</strong> Pondasi dalam (tiang pancang/bored pile), Baja WF, Wiremesh, high ceiling 3,5–4 m</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Lantai:</strong> Marmer impor (Statuario/Carrara/Travertine) / big slab &amp; parket kayu solid</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Sanitasi:</strong> TOTO Neorest, Kohler, atau Grohe</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Pintu &amp; Kaca:</strong> Jati/ulin oversized + smart lock, aluminium/UPVC + double/tempered glass</span></li>
+              <li class="flex gap-2.5"><span class="text-brass-400 font-bold">•</span><span><strong>Utilitas:</strong> Smart home, listrik 5.500–11.000+ VA, solar water heater, opsi lift &amp; pool</span></li>
+            </ul>
+
+            <button type="button" data-select-tier="luxury" class="mt-6 w-full py-2.5 rounded-xl bg-brass-500 hover:bg-brass-400 text-ink-950 font-semibold text-sm transition-colors">
+              Simulasi Kelas Luxury
+            </button>
+          </div>
+        </article>
+      </div>
+        </div>
+        <div data-hub-panel="luxury" class="hub-panel hidden">
+    <div class="max-w-3xl mb-12">
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-600 mb-2">Standar Arsitektural</p>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink-950">Detail Spesifikasi &amp; Ketentuan Lahan Luxury</h2>
         <p class="mt-3 text-sm sm:text-base text-zinc-600">Untuk mencapai karakter hunian Luxury yang sesungguhnya, proyek mensyaratkan lahan luas dengan bangunan berdiri terpisah (<em>detached</em>) agar privasi, sirkulasi udara 4 sisi, serta proporsi fasad terwujud maksimal.</p>
@@ -763,11 +793,9 @@
           </ul>
         </div>
       </div>
-    </section>
-
-    <!-- COMPARISON TABLE -->
-    <section id="perbandingan" class="overflow-hidden bg-white py-16 sm:py-24 border-y border-zinc-200/80">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        </div>
+        <div data-hub-panel="perbandingan" class="hub-panel hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-2xl mb-10">
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-600 mb-2">Ringkasan Teknis</p>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink-950">Perbandingan Spesifikasi Antar Kelas</h2>
@@ -836,11 +864,9 @@
           </table>
         </div>
       </div>
-    </section>
-
-    <!-- SAMPLE BUILDING CATEGORIES (Hunian & Komersial) -->
-    <section id="sampel-bangunan" class="overflow-hidden py-16 sm:py-24 bg-stonebg border-b border-zinc-200/80">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        </div>
+        <div data-hub-panel="sampel" class="hub-panel hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl mb-10">
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-600 mb-2">Panduan Pemetaan Proyek</p>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink-950">Sampel Tipe Bangunan: Hunian &amp; Komersial</h2>
@@ -939,10 +965,12 @@
           </div>
         </div>
       </div>
+        </div>
+      </div>
     </section>
 
     <!-- PROCESS STEPS & FAQ -->
-    <section id="faq" class="overflow-hidden py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="faq" class="overflow-hidden py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
         <div class="lg:col-span-5">
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-600 mb-2">Alur Kerja</p>
@@ -1030,7 +1058,7 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-ink-950 text-zinc-400 border-t border-white/10 py-10">
+  <footer class="bg-ink-950 text-zinc-400 border-t border-white/10 pt-8 pb-24 lg:pb-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
       <div class="text-center sm:text-left">
         <p class="font-semibold text-white">jasaarsitekjabar<span class="text-brass-400">.biz.id</span></p>
@@ -1039,6 +1067,17 @@
       <p class="text-zinc-500">&copy; 2026 jasaarsitekjabar.biz.id. Seluruh hak cipta dilindungi.</p>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Mini Total Bar -->
+  <div id="mobileStickyBar" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-ink-950/95 backdrop-blur-sm border-t border-brass-500/40 px-4 py-2.5 flex items-center justify-between gap-3">
+    <div class="min-w-0">
+      <span class="block text-[10px] uppercase tracking-wider text-zinc-400 leading-none">Estimasi Total</span>
+      <span id="mobileStickyTotal" class="block text-base font-bold text-brass-300 tabular-nums truncate mt-0.5">Rp 888.000.000</span>
+    </div>
+    <a href="#summaryPanel" class="shrink-0 px-3.5 py-2 rounded-lg bg-brass-500 hover:bg-brass-400 text-ink-950 font-bold text-xs whitespace-nowrap transition-colors">
+      Lihat Rincian
+    </a>
+  </div>
 
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-xl bg-ink-950 border border-brass-500/50 text-white text-xs sm:text-sm shadow-2xl"></div>
@@ -1151,6 +1190,9 @@
         }
       };
 
+      const FLOOR_MULT = { 1: 1.00, 2: 1.08, 3: 1.15, 4: 1.25 };
+      const FLOOR_LABEL = { 1: '1 lantai', 2: '2 lantai', 3: '3 lantai', 4: '4+ lantai/rooftop' };
+
       const state = {
         mode: 'baru',
         tier: 'cluster',
@@ -1207,6 +1249,12 @@
         brSurvey: document.getElementById('brSurvey'),
         surveyZone: document.getElementById('surveyZone'),
         brGrandTotal: document.getElementById('brGrandTotal'),
+        brFloorFactor: document.getElementById('brFloorFactor'),
+        demoWarn: document.getElementById('demoWarn'),
+        generalAlert: document.getElementById('generalAlert'),
+        generalAlertList: document.getElementById('generalAlertList'),
+        switchClusterGenBtn: document.getElementById('switchClusterGenBtn'),
+        mobileStickyTotal: document.getElementById('mobileStickyTotal'),
         copyBtn: document.getElementById('copyBtn'),
         waBtn: document.getElementById('waBtn'),
         toast: document.getElementById('toast'),
@@ -1330,7 +1378,7 @@
           `• Kelas Bangunan: ${data.cfg.name}`,
           `• Tarif Simulasi: ${formatRp(state.rate)} / m²`,
           `• Luas Tanah: ${data.land} m² (Lebar muka ${data.width} m)`,
-          `• Luas Bangunan: ${data.build} m² (${data.floors} lantai)`,
+          `• Luas Bangunan: ${data.build} m² (${data.floorsText}${data.floorMult > 1 ? ', koefisien ×' + data.floorMult.toFixed(2).replace('.', ',') : ''})`,
           `• Posisi Bangunan: ${state.detached ? 'Terpisah (Detached)' : 'Menempel (Deret/Attached)'}`,
           `• Estimasi KDB: ${data.kdb}%`,
           `• Add-ons: ${addonList.length ? addonList.join(', ') : 'Tidak ada'}`,
@@ -1384,6 +1432,30 @@
           }
         }
 
+        // Floor multiplier (realistic structural cost scaling)
+        const floorMult = FLOOR_MULT[floors] || (floors >= 4 ? 1.25 : 1.00);
+        const floorsText = FLOOR_LABEL[floors] || `${floors} lantai`;
+
+        // General technical warnings (Standar >1 lt, narrow frontage, extreme land, footprint > land)
+        const genIssues = [];
+        let showUpgradeCluster = false;
+        if (state.tier === 'standar' && floors >= 2 && state.projectTypeKey !== 'cabin') {
+          genIssues.push(`Kelas <strong>Standar</strong> direkomendasikan untuk 1 lantai. Untuk <strong>${floorsText}</strong>, struktur pondasi &amp; kolom wajib naik minimal ke <strong>Cluster (Medium)</strong>.`);
+          showUpgradeCluster = true;
+        }
+        if (state.projectTypeKey !== 'cabin') {
+          if (land < 36) genIssues.push(`Luas tanah (${land} m²) sangat terbatas (&lt; 36 m²). Desain &amp; perizinan perlu verifikasi teknis.`);
+          if (width < 3) genIssues.push(`Lebar muka lahan (${width} m) sangat sempit (&lt; 3 m) — sulit untuk sirkulasi, tangga, &amp; carport.`);
+          if (footprint > land) genIssues.push(`Tapak lantai 1 (±${Math.round(footprint)} m²) melebihi luas tanah (${land} m²). Tambah jumlah lantai atau kurangi luas bangunan.`);
+        }
+        if (genIssues.length > 0) {
+          el.generalAlertList.innerHTML = genIssues.map((i) => `<li>${i}</li>`).join('');
+          el.generalAlert.classList.remove('hidden');
+          el.switchClusterGenBtn.classList.toggle('hidden', !showUpgradeCluster);
+        } else {
+          el.generalAlert.classList.add('hidden');
+        }
+
         // Luxury compliance validation (exempt Smart Cabin / Capsule per-unit)
         if (state.tier === 'luxury' && state.projectTypeKey === 'cabin') {
           el.luxuryAlert.classList.add('hidden');
@@ -1410,7 +1482,7 @@
           el.luxuryOk.classList.add('hidden');
         }
 
-        const physicalCost = build * state.rate;
+        const physicalCost = Math.round(build * state.rate * floorMult);
         let addonsCost = 0;
         if (el.addonDesign.checked) addonsCost += build * 150000;
         if (el.addonPool.checked) addonsCost += cfg.poolPrice;
@@ -1424,13 +1496,16 @@
         const demoBaseCost = demoAreaVal * demoRate;
         const demoTotal = demoBaseCost + debrisCost;
         el.debrisPriceLabel.textContent = formatShortRp(demoAreaVal * 0.25 * 125000);
+        el.debrisPriceLabel.classList.toggle('opacity-40', !el.includeDebris.checked);
+        el.debrisPriceLabel.classList.toggle('line-through', !el.includeDebris.checked);
+        if (el.demoWarn) el.demoWarn.classList.toggle('hidden', !(state.mode === 'renovasi' && demoAreaVal <= 0));
 
         const total = physicalCost + demoTotal + addonsCost;
         const contingency = total * 0.05;
         const grandTotal = total + contingency;
 
-        const minTotal = build * cfg.minRate + demoTotal + addonsCost;
-        const maxTotal = build * (state.tier === 'luxury' ? 12000000 : cfg.maxRate) + demoTotal + addonsCost;
+        const minTotal = Math.round(build * cfg.minRate * floorMult) + demoTotal + addonsCost;
+        const maxTotal = Math.round(build * (state.tier === 'luxury' ? 12000000 : cfg.maxRate) * floorMult) + demoTotal + addonsCost;
 
         el.summaryTierBadge.textContent = state.mode === 'renovasi' ? `Renovasi · ${cfg.short}` : cfg.short;
         // Update Dynamic "Dapat Rumah Seperti Apa?" card based on Tier + Project Purpose
@@ -1440,15 +1515,27 @@
         if (el.previewImg && el.previewImg.getAttribute('src') !== targetImg) {
           el.previewImg.setAttribute('src', targetImg);
         }
-        el.previewBadge.textContent = `${state.projectLabel} · ${cfg.short} ${formatShortRp(state.rate)}/m²`;
+        const dynamicLabel = (state.projectTypeKey === 'rumah_standar' && floors >= 2)
+          ? `Rumah Minimalis ${floorsText}`
+          : state.projectLabel;
+        el.previewBadge.textContent = `${dynamicLabel} · ${cfg.short} ${formatShortRp(state.rate)}/m²`;
         const estRooms = state.projectTypeKey === 'cabin'
           ? '1 unit modular (±18–25 m²)'
           : (state.projectTypeKey === 'kafe' || state.projectTypeKey === 'resto'
-            ? `ruang usaha & dapur (±${build.toLocaleString('id-ID')} m²)`
+            ? `ruang usaha & dapur (±${build.toLocaleString('id-ID')} m², ${floorsText})`
             : (state.projectTypeKey === 'kos'
-              ? `±${Math.max(2, Math.floor(build / 18))} kamar sewa`
-              : (build < 75 ? '2–3 KT · 1–2 KM (1 lantai)' : (build < 180 ? '3–4 KT · 2–3 KM (2 lantai)' : '4+ KT · Open-plan luas & teras'))));
-        el.previewHeadline.textContent = `Di tarif ${formatShortRp(state.rate)}/m² × ${build.toLocaleString('id-ID')} m² (≈ ${formatShortRp(physicalCost)} fisik) → acuan ${estRooms}`;
+              ? `±${Math.max(1, Math.floor(build / 18))} kamar sewa (${floorsText})`
+              : (build < 36
+                ? `Studio / 1 KT · 1 KM (${floorsText})`
+                : (build < 60
+                  ? `2 KT · 1 KM (${floorsText})`
+                  : (build < 90
+                    ? `2–3 KT · 1–2 KM (${floorsText})`
+                    : (build < 180
+                      ? `3–4 KT · 2–3 KM (${floorsText})`
+                      : `4+ KT · Open-plan luas & teras (${floorsText})`))))));
+        const multTxt = floorMult > 1 ? ` ×${floorMult.toFixed(2).replace('.', ',')}` : '';
+        el.previewHeadline.textContent = `Tarif ${formatShortRp(state.rate)}/m² × ${build.toLocaleString('id-ID')} m²${multTxt} (≈ ${formatShortRp(physicalCost)} fisik) → acuan ${estRooms}`;
         el.previewDesc.textContent = (sampleMeta && sampleMeta.desc && state.previewView === 'eksterior')
           ? sampleMeta.desc
           : cfg.visualDesc;
@@ -1459,6 +1546,8 @@
         el.brDemo.textContent = formatRp(demoTotal);
         el.brPhysicalLabel.textContent = state.mode === 'renovasi' ? 'Pasang / Bangun Baru' : 'Konstruksi Fisik';
         el.brArea.textContent = build.toLocaleString('id-ID');
+        if (el.brFloorFactor) el.brFloorFactor.textContent = floorMult > 1 ? ` · ${floorsText} ×${floorMult.toFixed(2).replace('.', ',')}` : ` · ${floorsText}`;
+        if (el.mobileStickyTotal) el.mobileStickyTotal.textContent = formatRp(total);
         el.brPhysical.textContent = formatRp(physicalCost);
         el.brAddons.textContent = formatRp(addonsCost);
         const surveyInfo = SURVEY_ZONES[el.surveyZone.value] || SURVEY_ZONES.z1;
@@ -1478,7 +1567,7 @@
           costChart.update();
         }
 
-        const summaryText = buildSummaryMessage({ cfg, land, build, width, floors, kdb, physicalCost, addonsCost, demoAreaVal, demoTotal, debrisCost, total, grandTotal, surveyInfo });
+        const summaryText = buildSummaryMessage({ cfg, land, build, width, floors, floorsText, floorMult, kdb, physicalCost, addonsCost, demoAreaVal, demoTotal, debrisCost, total, grandTotal, surveyInfo });
         el.waBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(summaryText)}`;
         el.copyBtn.dataset.summary = summaryText;
       }
@@ -1562,6 +1651,37 @@
       document.querySelectorAll('.detached-btn').forEach((btn) => {
         btn.addEventListener('click', () => setDetached(btn.dataset.detached === 'yes'));
       });
+
+      function setHubTab(tabName) {
+        document.querySelectorAll('.hub-tab').forEach((btn) => {
+          const active = btn.dataset.hubTab === tabName;
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+          btn.classList.toggle('bg-ink-950', active);
+          btn.classList.toggle('text-brass-300', active);
+          btn.classList.toggle('border-ink-950', active);
+          btn.classList.toggle('bg-white', !active);
+          btn.classList.toggle('text-ink-900', !active);
+          btn.classList.toggle('border-zinc-300', !active);
+        });
+        document.querySelectorAll('.hub-panel').forEach((panel) => {
+          panel.classList.toggle('hidden', panel.dataset.hubPanel !== tabName);
+        });
+      }
+
+      document.querySelectorAll('.hub-tab').forEach((btn) => {
+        btn.addEventListener('click', () => setHubTab(btn.dataset.hubTab));
+      });
+
+      document.querySelectorAll('.tab-jump').forEach((link) => {
+        link.addEventListener('click', () => setHubTab(link.dataset.openTab));
+      });
+
+      if (el.switchClusterGenBtn) {
+        el.switchClusterGenBtn.addEventListener('click', () => {
+          setTier('cluster', false);
+          showToast('Kelas dinaikkan ke Cluster (Medium) untuk struktur bertingkat.');
+        });
+      }
 
       el.switchClusterBtn.addEventListener('click', () => {
         setTier('cluster', false);
